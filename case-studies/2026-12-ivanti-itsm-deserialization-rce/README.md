@@ -108,11 +108,11 @@ _Analyst note:_ the researchers state public technical information is not yet su
 
 _Fill this section with your own words. It is what makes the case study yours._
 
-- **What I studied:** insecure deserialization (concepts and hands-on labs).
-- **Key lesson from labs:** _[e.g. what made the vulnerability exploitable, which formats/languages you practised]_
-- **How the labs connect to this case:** _[e.g. JSON/.NET type handling vs. the formats you practised]_
-- **What surprised me:** _[...]_
-- **What I would investigate next:** _[...]_
+- What I studied: Insecure deserialization on PortSwigger Web Security Academy, completing all the labs from tampering with serialized cookies up to custom gadget chains.
+- Key lesson from labs: The attacker doesn't upload code; they control the data that decides which objects the app builds, so the app's own code (a gadget chain) does the damage.
+- How the labs connect to this case: The labs showed the same root cause the Ivanti payload relies on (untrusted data deserialized without restriction), just in a different format, so recognising the pattern transfers.
+- What surprised me: You don't need code execution to cause harm, since simply editing a serialized value or type can break the app's logic.
+- What I would investigate next: How .NET JSON serializers handle type information, and building a detection for a web process spawning PowerShell.
 
 ## 10. References
 
