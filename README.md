@@ -12,7 +12,8 @@ A growing journal of security case studies, written in the style of a threat int
 
 | # | Date | Case | Category | Key concepts |
 |---|---|---|---|---|
-| 1 | 2026-12 | [Ivanti ITSM: exploitation attempt one day after a CVSS 10.0 patch](case-studies/2026-12-ivanti-itsm-deserialization-rce/README.md) | Exploitation / RCE | Insecure deserialization, patch-to-exploit window, honeypots |
+| 1 | 2026-11 | [TypoPrompting: DNS lookalike-domain lab](case-studies/2026-11-typoprompting-dns-lookalike-lab/README.md) | DNS / Defensive detection | Typosquatting, NSD, Unbound, NXDOMAIN blocking |
+| 2 | 2026-12 | [Ivanti ITSM: exploitation attempt one day after a CVSS 10.0 patch](case-studies/2026-12-ivanti-itsm-deserialization-rce/README.md) | Exploitation / RCE | Insecure deserialization, patch-to-exploit window, honeypots |
 
 ## Concept Notes
 
