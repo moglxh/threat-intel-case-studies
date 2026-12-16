@@ -38,7 +38,7 @@ threat-intel-case-studies/
         └── README.md
 ```
 
-## IGNORE Adding a New Case Study (My personal guide to stay locked in to the way i report.)
+## // Adding a New Case Study (My personal guide to stay locked in to the way i report.) IGNORE.
 
 1. Copy `templates/case-study-template.md` to `case-studies/YYYY-MM-short-name/README.md`.
 2. Fill in the sections. Mark anything unconfirmed as such and give a confidence level.
