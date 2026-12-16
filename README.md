@@ -27,14 +27,14 @@ Short reference notes that case studies link to.
 
 ```
 threat-intel-case-studies/
-├── README.md                  <- this index
+├── README.md                 
 ├── .gitignore
 ├── templates/
-│   └── case-study-template.md <- copy this for each new case
-├── concepts/                  <- reusable concept notes
+│   └── case-study-template.md 
+├── concepts/                  
 │   └── insecure-deserialization.md
 └── case-studies/
-    └── YYYY-MM-short-name/    <- one folder per case
+    └── YYYY-MM-short-name/   
         └── README.md
 ```
 
