@@ -4,7 +4,7 @@
 |---|---|
 | **Status** | Draft v1 |
 | **Date of reporting** | 2026-12-10 |
-| **Analyst** | _your name / handle_ |
+| **Analyst** | moglxh |
 | **Category** | Vulnerability exploitation / Insecure deserialization / RCE |
 | **Affected product** | Ivanti IT Service Management (ITSM) |
 | **Primary CVE (patched)** | CVE-2026-126124 (CVSS 10.0) |

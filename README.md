@@ -46,4 +46,4 @@ threat-intel-case-studies/
 
 ## About
 
-Written by _your name / handle_. Feedback and corrections welcome via issues.
+Written by moglxh. Feedback and corrections welcome via issues.
