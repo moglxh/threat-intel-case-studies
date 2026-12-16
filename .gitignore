@@ -1,0 +1,12 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Never commit secrets or raw captured data
+*.env
+*.pem
+*.key
+*.pcap
+*.har
